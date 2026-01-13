@@ -1,0 +1,11 @@
+F:\Лаби 2023-2024\Дипломна\Client\Client\bin\Debug\Client.exe.config
+F:\Лаби 2023-2024\Дипломна\Client\Client\bin\Debug\Client.exe
+F:\Лаби 2023-2024\Дипломна\Client\Client\bin\Debug\Client.pdb
+F:\Лаби 2023-2024\Дипломна\Client\Client\obj\Debug\Client.csproj.AssemblyReference.cache
+F:\Лаби 2023-2024\Дипломна\Client\Client\obj\Debug\Client.Form1.resources
+F:\Лаби 2023-2024\Дипломна\Client\Client\obj\Debug\Client.Form2.resources
+F:\Лаби 2023-2024\Дипломна\Client\Client\obj\Debug\Client.Properties.Resources.resources
+F:\Лаби 2023-2024\Дипломна\Client\Client\obj\Debug\Client.csproj.GenerateResource.cache
+F:\Лаби 2023-2024\Дипломна\Client\Client\obj\Debug\Client.csproj.CoreCompileInputs.cache
+F:\Лаби 2023-2024\Дипломна\Client\Client\obj\Debug\Client.exe
+F:\Лаби 2023-2024\Дипломна\Client\Client\obj\Debug\Client.pdb
